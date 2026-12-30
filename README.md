@@ -26,6 +26,8 @@ A field guide to AI companion memory, chat exports, roleplay tools and research.
 - [ChatGPT Temporary Chat](https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt) — read the retention details before testing a temporary conversation.
 - [SillyTavern World Info](https://docs.sillytavern.app/usage/core-concepts/worldinfo/) — experiment with activating a piece of fictional background through a keyword.
 - [SillyTavern Summarize](https://docs.sillytavern.app/extensions/summarize/) — compare an automatically generated summary with what you would keep yourself.
+- [Reveries](https://github.com/Eldridge-Frost/reveries) — free, local-first Android companion (Veronica, an adult human-sized android): memories stay on device, no account, no subscription; stars/pins with source + original kept, automatic summarization, sparks/thoughts pinned to their turn, Lucy's tape (corrections supersede, never erase), temporal bridge. Bring your own model (local server or OpenAI-compatible API). CC BY-NC-ND source-available, not open source.
+- [WiseGuy](https://github.com/Eldridge-Frost/wiseguy) — free, local-first Android male AI friend with the same memory controls: time to first memory in one tap, stars/pins, automatic summarization, sparks/thoughts, Lucy's tape, Hotline voice. Memories on device, no account, no subscription; bring your own model. CC BY-NC-ND source-available, not open source.
 
 **Try it with fictional data.** Tell a character that an imaginary café has a blue door. In a new conversation, ask what the character remembers without suggesting a color. Record the settings, the date, and whether the character was uncertain. A single correct reply cannot establish how memory works.
 
